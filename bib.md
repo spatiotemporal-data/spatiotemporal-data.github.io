@@ -37,7 +37,7 @@ For any data $$\{x_i,y_i\}_{i\in[n]}$$, the predictor is $$y_i\approx h(x_i)$$. 
 
 $$\mathbb{P}(h(x)\in\mathcal{C}(x))\geq 1-\alpha\quad\text{(converage guarantee)}$$
 
-which is the goal of conformal prediction. 
+which is the goal of conformal prediction, i.e., constructing a prediction region for a new test $x$ such that it contains the true response $y$ with probability at least $1-\alpha$.
 
 
 <br>
