@@ -217,6 +217,33 @@ Time-varying autoregression for discovering spatial and temporal patterns of dyn
   color: white;
   padding: 10px;
 ">
+<p style="font-size: 14px; color: white" align = "center"> <b>Interactive Visualization Tool for Analyzing Subway Infrastructure</b> </p>
+
+<p align="center">
+<a href="https://xinychen.github.io/subway">
+<img align="middle" src="https://xinychen.github.io/graphic/subway.png" width="600" />
+</a>
+</p>
+
+<p style="font-size: 14px; color: white" align = "center"> 🔨 Anotating the time series periodicity of hourly ridesharing trip time series in Chicago since April 1, 2024.</p>
+
+</div>
+
+<br>
+
+<br>
+
+<div style="
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  background: #626a73;
+  color: white;
+  padding: 10px;
+">
 <p style="font-size: 14px; color: white" align = "center"> <b>Interactive Visualization Tool for Analyzing Time Series Periodicity</b> </p>
 
 <p align="center">
