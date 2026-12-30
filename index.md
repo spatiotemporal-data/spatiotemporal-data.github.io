@@ -228,7 +228,7 @@ When track work closes stations to train traffic, two districts can lose their l
 
 <p align="center">
 <a href="https://xinychen.github.io/subway">
-<img align="middle" src="https://xinychen.github.io/graphic/subway.png" width="600" />
+<img align="middle" src="https://xinychen.github.io/graphic/subway.png" width="650" />
 </a>
 </p>
 
