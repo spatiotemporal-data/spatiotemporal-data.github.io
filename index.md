@@ -196,14 +196,6 @@ Time-varying autoregression for discovering spatial and temporal patterns of dyn
 
 <p style="font-size: 14px; color: gray" align = "center"> 🔨 Explaining a simple solution to the optimization of Orthogonal Procrustes Problem (OPP).</p>
 
-
-<br>
-
-### Research Visualization
-
-🌱 [Awesome LaTeX Drawing](https://spatiotemporal-data.github.io/awesome-latex-drawing/). Drawing and generating academic graphics in LaTeX for visualization purposes in research.
-
-
 <br>
 
 <div style="
@@ -213,11 +205,26 @@ Time-varying autoregression for discovering spatial and temporal patterns of dyn
   margin-left: -50vw;
   margin-right: -50vw;
   width: 100vw;
-  background: #626a73;
-  color: white;
+  background: #FCEDBB;
+  color: #626a73;
   padding: 10px;
 ">
-<p style="font-size: 14px; color: white" align = "center"> <b>Interactive Visualization Tool for Analyzing Subway Infrastructure</b> </p>
+
+<div style="
+  max-width: 740px; /* Optional: Limits how wide it can get */
+  margin: 0 auto; /* Centers the text */
+  padding: 1px 10px; /* Small side padding for better readability */
+">
+
+<p style="font-size: 17px;"><a href="https://spatiotemporal-data.github.io/posts/spectral/"><b>Spectral Connectivity</b></a> 🌱🌱 </p>
+
+When track work closes stations to train traffic, two districts can lose their last detour while their shortest metro route stays open. For a fixed number of closures, we ask which combination most weakens the network while all open stations remain reachable. Can one more closure then produce the worst possible split? We quantify weakening by the relative loss of algebraic connectivity.
+
+</div>
+
+</div>
+
+<br>
 
 <p align="center">
 <a href="https://xinychen.github.io/subway">
@@ -225,11 +232,14 @@ Time-varying autoregression for discovering spatial and temporal patterns of dyn
 </a>
 </p>
 
-<p style="font-size: 14px; color: white" align = "center"> 🔨 Anotating the time series periodicity of hourly ridesharing trip time series in Chicago since April 1, 2024.</p>
-
-</div>
+<p style="font-size: 14px; color: white" align = "center"> 🔨 Interative visualization for analyzing global subway infrastructure.</p>
 
 <br>
+
+### Research Visualization
+
+🌱 [Awesome LaTeX Drawing](https://spatiotemporal-data.github.io/awesome-latex-drawing/). Drawing and generating academic graphics in LaTeX for visualization purposes in research.
+
 
 <br>
 
