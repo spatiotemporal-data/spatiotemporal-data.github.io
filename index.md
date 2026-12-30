@@ -232,7 +232,7 @@ When track work closes stations to train traffic, two districts can lose their l
 </a>
 </p>
 
-<p style="font-size: 14px; color: white" align = "center"> 🔨 Interative visualization for analyzing global subway infrastructure.</p>
+<p style="font-size: 14px; color: gray" align = "center"> 🔨 Interative visualization for analyzing global subway infrastructure.</p>
 
 <br>
 
